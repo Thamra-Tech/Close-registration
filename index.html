@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thamra Tech - تم إغلاق التسجيل</title>
+    <!-- تضمين خط Cairo من Google Fonts لتحسين الخط العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <!-- تضمين مكتبة Font Awesome للأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* تعريف الألوان الأساسية والمتدرجة */
+        :root {
+            --primary-green: #15783f;
+            --secondary-green: #0c542a;
+            --light-bg: rgba(255, 255, 255, 0.1);
+            --dark-text: #2c3e50;
+            --light-text: #ecf0f1;
+            --gradient-start: #097b33;
+            --gradient-end: #3bbb6a;
+        }
+
+        /* تنسيقات الجسم والخلفية */
+        body {
+            font-family: 'Cairo', sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            color: var(--light-text);
+            /* خلفية متدرجة مع تأثير حركة خفيف */
+            background: linear-gradient(-45deg, var(--gradient-start), var(--gradient-end), var(--secondary-green), var(--primary-green));
+            background-size: 400% 400%;
+            animation: gradient-animation 15s ease infinite;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* حركة الخلفية المتدرجة */
+        @keyframes gradient-animation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* تنسيقات الحاوية الرئيسية للمحتوى */
+        .container {
+            background-color: var(--light-bg);
+            backdrop-filter: blur(10px); /* تأثير ضبابي عصري */
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            max-width: 90%;
+            width: 500px;
+            box-sizing: border-box;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            /* إضافة حركة نبض خفيفة للفت الانتباه */
+            animation: pulse 2s infinite ease-in-out;
+        }
+
+        /* حركة النبض */
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+            100% { transform: scale(1); }
+        }
+
+        /* تنسيقات الأيقونة الرئيسية */
+        .icon {
+            font-size: 80px;
+            color: var(--light-text);
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        /* تنسيقات العنوان */
+        h1 {
+            font-size: 2.5rem;
+            margin: 0 0 10px;
+            font-weight: 700;
+            color: var(--light-text);
+        }
+
+        /* تنسيقات الوصف */
+        p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        /* تنسيقات قسم وسائل التواصل الاجتماعي */
+        .social-media {
+            margin-top: 30px;
+        }
+
+        .social-media a {
+            color: var(--light-text);
+            font-size: 1.8rem;
+            margin: 0 15px;
+            transition: transform 0.3s ease, color 0.3s ease;
+        }
+
+        /* تأثير عند التحويم على أيقونات السوشيال ميديا */
+        .social-media a:hover {
+            color: var(--light-text);
+            transform: scale(1.2);
+            text-shadow: 0 0 10px var(--light-text);
+        }
+
+        /* تنسيقات متجاوبة للشاشات الصغيرة */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+            .icon {
+                font-size: 60px;
+            }
+            .container {
+                padding: 30px 20px;
+            }
+            .social-media a {
+                font-size: 1.5rem;
+                margin: 0 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- أيقونة القفل التي تعبر عن إغلاق التسجيل -->
+        <i class="fas fa-lock icon"></i>
+
+        <!-- عنوان الصفحة -->
+        <h1>تم إغلاق التسجيل</h1>
+
+        <!-- وصف الصفحة -->
+        <p>
+            شكراً لاهتمامكم. لقد تم إغلاق باب التسجيل لفرص التطوع حالياً. تابعونا على صفحاتنا في وسائل التواصل الاجتماعي لتبقوا على اطلاع بفرصنا المستقبلية.
+        </p>
+
+        <!-- قسم وسائل التواصل الاجتماعي -->
+        <div class="social-media">
+            <h3>تابعونا للمزيد من الفرص:</h3>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-tiktok"></i></a>
+            <a href="https://www.facebook.com/profile.php?id=61579471070182&mibextid=ZbWKwL" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.linkedin.com/in/ahmed-tawheed-165335252?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+    </div>
+</body>
+</html>
